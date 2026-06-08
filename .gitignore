@@ -1,0 +1,56 @@
+# Dependencies
+node_modules/
+.pnp/
+.pnp.js
+
+# Build output (Vite renderer)
+dist/
+
+# electron-builder output
+release/
+
+# Binarios de FFmpeg/FFprobe (se regeneran con: npm run prepare:ffmpeg)
+resources/bin/
+*.exe
+*.dll
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Cachés de herramientas
+.vite/
+.cache/
+.eslintcache
+.parcel-cache/
+
+# Variables de entorno
+.env
+.env.*
+!.env.example
+
+# Sistema operativo
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editores / IDE
+.vscode/
+.idea/
+.claude/
+*.swp
+*.swo
+*~
+
+# Temporales
+tmp/
+temp/
+*.tmp
